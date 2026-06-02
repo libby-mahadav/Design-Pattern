@@ -1,0 +1,14 @@
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\bin\Debug\net10.0\DataEngine.exe
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\bin\Debug\net10.0\DataEngine.deps.json
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\bin\Debug\net10.0\DataEngine.runtimeconfig.json
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\bin\Debug\net10.0\DataEngine.dll
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\bin\Debug\net10.0\DataEngine.pdb
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\obj\Debug\net10.0\DataEngine.GeneratedMSBuildEditorConfig.editorconfig
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\obj\Debug\net10.0\DataEngine.AssemblyInfoInputs.cache
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\obj\Debug\net10.0\DataEngine.AssemblyInfo.cs
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\obj\Debug\net10.0\DataEngine.csproj.CoreCompileInputs.cache
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\obj\Debug\net10.0\DataEngine.dll
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\obj\Debug\net10.0\refint\DataEngine.dll
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\obj\Debug\net10.0\DataEngine.pdb
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\obj\Debug\net10.0\DataEngine.genruntimeconfig.cache
+C:\פרוייקט בדיזיין פטרנס\DataEngine\DataEngine\obj\Debug\net10.0\ref\DataEngine.dll
